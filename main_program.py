@@ -1,6 +1,4 @@
 # Program Thermographic testing simulator
-# By AHMED BAOUCHI GRADUATE AEROSPACE AND M2 CNDM, FACULTY OF PHYSICS, UNIV. USTHB.
-# ALL RIGHTS RESIRVED
 import os
 import numpy as np
 import utilities as utl
