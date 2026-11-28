@@ -1,0 +1,71 @@
+# ==============================================================================
+# THERMO-SIMULATION FULL AUTO-INPUT FILE (Generated via GUI)
+# ==============================================================================
+# --- 1. DIMENSIONS ---
+40.0
+3.7
+# --- 2. SUB-DIVISIONS (nLayers, nPartitions) ---
+3
+3
+# --- 3. PHYSICAL LIMITS ---
+19.0
+21.0
+1.7
+2.0
+# --- 4. NUMBER OF SUB-DOMAINS ---
+3
+# --- 5. SUB-DOMAIN GRID ASSIGNMENT ---
+1
+1
+1
+2
+3
+2
+1
+1
+1
+# --- 6. SUB-DOMAIN LABELS (Blank lines keep defaults) ---
+Carbon/Epoxy
+Adhésive
+Air
+# --- 7. MESH ELEMENTS & BIAS ---
+25
+5
+25
+1
+14
+3
+14
+1
+# --- 8. MATERIAL PROPERTIES ---
+# Sub-Domain 1
+1
+0.7172
+4.9075e-07
+# Sub-Domain 2
+1
+0.2114
+1.5033e-07
+# Sub-Domain 3
+1
+0.0
+0.0
+# --- 9. SIMULATION & EXCITATION SETUP ---
+60.0
+2
+60.0
+3000.0
+0.2
+0.1
+# --- 10. INITIAL TEMPERATURE ---
+22.0
+# --- 11. DATA SAVE ---
+2
+# --- 12. POST-PROCESSING SCALE FACTOR ---
+0.3
+# --- 13. VIDEO EXPORT ---
+1
+thermal_simulation_video
+20
+250
+4000
