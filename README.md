@@ -202,11 +202,11 @@ When the **6-Panel Interactive Thermal Viewer** opens at the end of a run:
 If you use this software or methodology in your coursework, reports, or research, please cite it as:
 
 ```bibtex
-@software{baouchi2026_thermography2d,
+@software{baouchi2026_2d-Active-Thermography-Testing-Simulator,
   author  = {Baouchi, Ahmed},
   title   = {2D Active Thermography Numerical Simulator},
   year    = {2026},
-  url     = {https://github.com/your-username/2d-active-thermography-simulator},
+  url     = {https://github.com/ahmed-baouchi-02/2d-Active-Thermography-Testing-Simulator/},
   note    = {Finite-difference transient heat conduction solver with PT, LIT, SHT, and FMT excitation and Hilbert phase-shift analysis}
 }
 ```
