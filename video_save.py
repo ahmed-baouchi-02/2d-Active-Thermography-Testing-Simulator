@@ -18,14 +18,14 @@ def export_thermal_video(
     bitrate=5000,
     step_stride=1,
     y_pad_ratio=0.35,
-    n_levels=256,
+    n_levels=12,
     temp_cmap="rainbow",
     flux_cmap="magma",
-    phase_cmap="twilight",
+    phase_cmap="RdBu_r",
 ):
     """
     Export an animation (.mp4 via FFmpeg or .gif via Pillow) of T(idx_x, idx_z, idx_t)
-    using in-place artist updates for fast rendering.
+    with globally locked colorbars and graded normalized heat flux across all frames.
     """
     if step_stride < 1:
         raise ValueError(f"step_stride must be >= 1, got {step_stride}")
@@ -42,6 +42,7 @@ def export_thermal_video(
         temp_cmap=temp_cmap,
         flux_cmap=flux_cmap,
         phase_cmap=phase_cmap,
+        n_flux_levels=n_levels,
         interactive_hint=False,
     )
 
